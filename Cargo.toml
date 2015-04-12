@@ -16,3 +16,7 @@ rational, and complex types.
 [dependencies]
 rustc-serialize = "0.3.5"
 rand = "0.3.3"
+
+[dev-dependencies.num_macros]
+path = "num_macros/"
+version = "0.1.22"
