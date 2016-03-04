@@ -1,0 +1,24 @@
+[package]
+authors = ["Łukasz Jan Niemier <lukasz@niemier.pl>"]
+name = "num-rational"
+version = "0.1.0"
+
+[dependencies]
+
+[dependencies.pure-bigint]
+optional = true
+path = "../bigint"
+
+[dependencies.num-integer]
+path = "../integer"
+
+[dependencies.num-traits]
+path = "../traits"
+
+[dependencies.serde]
+optional = true
+version = "0.7.0"
+
+[features]
+default = ["bigint"]
+bigint = ["pure-bigint"]
