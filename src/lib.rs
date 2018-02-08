@@ -69,6 +69,10 @@
 //! # fn main() {
 //! # }
 //! ```
+//!
+//! ## Compatibility
+//!
+//! The `pure-bigint` crate is tested for rustc 1.8 and greater.
 
 #![doc(html_root_url = "https://docs.rs/pure-bigint/0.1")]
 
