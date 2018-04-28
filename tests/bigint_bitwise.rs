@@ -1,14 +1,14 @@
 extern crate pure_bigint;
 extern crate num_traits;
 
-use pure_bigint::{BigDigit, BigInt, Sign, ToBigInt};
+use pure_bigint::{BigInt, Sign, ToBigInt};
 use num_traits::ToPrimitive;
 use std::{i32, i64, u32};
 
 enum ValueVec {
     N,
-    P(&'static [BigDigit]),
-    M(&'static [BigDigit]),
+    P(&'static [u32]),
+    M(&'static [u32]),
 }
 
 use ValueVec::*;
