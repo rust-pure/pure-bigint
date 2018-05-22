@@ -47,6 +47,7 @@
 //! It's easy to generate large random numbers:
 //!
 //! ```rust
+//! # #[cfg(feature = "rand")]
 //! extern crate rand;
 //! extern crate pure_bigint as bigint;
 //!
