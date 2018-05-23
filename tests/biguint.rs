@@ -1,7 +1,6 @@
 extern crate pure_bigint;
 extern crate num_integer;
 extern crate num_traits;
-extern crate rand;
 
 use num_integer::Integer;
 use pure_bigint::{BigUint, ToBigUint};
