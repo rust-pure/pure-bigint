@@ -2,7 +2,7 @@ extern crate pure_bigint;
 extern crate num_traits;
 
 use pure_bigint::BigUint;
-use num_traits::{Zero, ToPrimitive};
+use num_traits::{ToPrimitive, Zero};
 
 mod consts;
 use consts::*;

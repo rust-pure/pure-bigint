@@ -3,7 +3,7 @@ extern crate num_traits;
 
 use pure_bigint::BigInt;
 use pure_bigint::Sign::Plus;
-use num_traits::{Zero, Signed, ToPrimitive};
+use num_traits::{Signed, ToPrimitive, Zero};
 
 use std::ops::Neg;
 
@@ -142,5 +142,4 @@ fn test_scalar_div_rem() {
             check(&a, b, &c, &d);
         }
     }
-
 }
