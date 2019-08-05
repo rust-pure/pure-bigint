@@ -1,4 +1,5 @@
 #![cfg(feature = "quickcheck")]
+#![cfg(feature = "quickcheck_macros")]
 
 extern crate pure_bigint;
 extern crate num_integer;
