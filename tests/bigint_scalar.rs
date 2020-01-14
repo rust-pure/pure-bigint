@@ -1,6 +1,3 @@
-extern crate pure_bigint;
-extern crate num_traits;
-
 use pure_bigint::BigInt;
 use pure_bigint::Sign::Plus;
 use num_traits::{Signed, ToPrimitive, Zero};

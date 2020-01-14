@@ -1,7 +1,3 @@
-extern crate pure_bigint;
-extern crate num_integer;
-extern crate num_traits;
-
 use pure_bigint::Sign::Plus;
 use pure_bigint::{BigInt, ToBigInt};
 use pure_bigint::{BigUint, ToBigUint};
