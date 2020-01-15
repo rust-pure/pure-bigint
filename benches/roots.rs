@@ -1,9 +1,6 @@
 #![feature(test)]
 #![cfg(feature = "rand")]
 
-extern crate pure_bigint;
-extern crate num_traits;
-extern crate rand;
 extern crate test;
 
 use pure_bigint::{BigUint, RandBigInt};
