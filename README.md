@@ -16,12 +16,6 @@ Add this to your `Cargo.toml`:
 pure-bigint = "0.3"
 ```
 
-and this to your crate root:
-
-```rust
-extern crate pure_bigint;
-```
-
 ## Features
 
 The `std` crate feature is enabled by default, and is mandatory before Rust
