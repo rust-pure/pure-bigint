@@ -19,9 +19,6 @@
 //! ## Example
 //!
 //! ```rust
-//! extern crate pure_bigint;
-//! extern crate num_traits;
-//!
 //! # fn main() {
 //! use pure_bigint::BigUint;
 //! use num_traits::{Zero, One};
@@ -47,9 +44,6 @@
 //! It's easy to generate large random numbers:
 //!
 //! ```rust,ignore
-//! extern crate rand;
-//! extern crate pure_bigint;
-//!
 //! use pure_bigint::{ToBigInt, RandBigInt};
 //!
 //! let mut rng = rand::thread_rng();
