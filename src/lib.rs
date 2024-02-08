@@ -81,7 +81,7 @@
 //!
 //! ## Compatibility
 //!
-//! The `pure-bigint` crate is tested for rustc 1.31 and greater.
+//! The `pure-bigint` crate is tested for rustc 1.60 and greater.
 
 #![doc(html_root_url = "https://docs.rs/pure-bigint/0.4")]
 #![warn(rust_2018_idioms)]
