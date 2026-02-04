@@ -13,7 +13,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-pure-bigint = "0.4"
+pure-bigint = "0.5"
 ```
 
 ## Features
@@ -29,12 +29,14 @@ if your compiler is not new enough.
 feature is enabled. To enable it include rand as
 
 ```toml
-rand = "0.8"
-pure-bigint = { version = "0.4", features = ["rand"] }
+rand = "0.10"
+pure-bigint = { version = "0.5", features = ["rand"] }
 ```
 
 Note that you must use the version of `rand` that `pure-bigint` is compatible
-with: `0.8`.
+with: `0.10`.
+
+You can similarly use `rand_core v0.10` for a more restricted subset.
 
 ## Releases
 
