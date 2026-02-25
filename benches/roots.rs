@@ -1,9 +1,8 @@
 #![feature(test)]
-#![cfg(feature = "rand_core")]
 
 extern crate test;
 
-use pure_bigint::{BigUint, RandBigInt};
+use pure_bigint::{BigRng010, BigUint};
 use test::Bencher;
 
 mod rng;
