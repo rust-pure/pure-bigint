@@ -3,7 +3,7 @@
 [![crate](https://img.shields.io/crates/v/pure-bigint.svg)](https://crates.io/crates/pure-bigint)
 [![documentation](https://docs.rs/pure-bigint/badge.svg)](https://docs.rs/pure-bigint)
 [![minimum rustc 1.60](https://img.shields.io/badge/rustc-1.60+-red.svg)](https://rust-lang.github.io/rfcs/2495-min-rust-version.html)
-[![build status](https://github.com/rust-pure/pure-bigint/workflows/master/badge.svg)](https://github.com/rust-pure/pure-bigint/actions)
+[![build status](https://github.com/rust-pure/pure-bigint/actions/workflows/main.yaml/badge.svg)](https://github.com/rust-pure/pure-bigint/actions/workflows/main.yaml)
 
 Big integer types for Rust, `BigInt` and `BigUint`.
 
