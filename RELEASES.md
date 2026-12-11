@@ -1,3 +1,9 @@
+# Release 0.5.2 (2026-12-11)
+
+- Precompute and warm carry lookup tables for wide scalar conversions via the
+  `pure-bigint-internal` backend, improving the common `From<u32>`/`From<u64>`
+  paths on supported platforms.
+
 # Release 0.5.1 (2026-07-04)
 
 - [Fixed a regression in the B-Z division algorithm.][348]
