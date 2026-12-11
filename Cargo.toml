@@ -15,7 +15,7 @@ rust-version = "1.60"
 
 [features]
 default = ["std"]
-std = ["num-integer/std", "num-traits/std"]
+std = ["num-integer/std", "num-traits/std", "dep:pure-bigint-internal"]
 arbitrary = ["dep:arbitrary"]
 quickcheck = ["dep:quickcheck"]
 rand_0_9 = ["rand_core_0_9", "dep:rand_0_9"]
@@ -97,3 +97,17 @@ default-features = false
 optional = true
 version = "1"
 default-features = false
+
+# Precomputed lookup-table backend. Only enabled with `std` (which is the
+# default) so the `no_std` path stays free of its transitive dependencies.
+[dependencies.pure-bigint-internal]
+version = "1"
+optional = true
+
+# Resolved from crates.io once `pure-bigint-internal` is published. This patch
+# keeps the repository building from git in the meantime and is dropped on
+# `cargo publish`, so the published manifest only requires the `version` above.
+# Locally the workspace root supplies a path-based patch instead.
+[patch.crates-io]
+pure-bigint-internal = { git = "https://github.com/rust-pure/pure-bigint-internal" }
+

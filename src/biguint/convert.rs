@@ -502,6 +502,12 @@ impl From<u32> for BigUint {
 impl From<u64> for BigUint {
     #[inline]
     fn from(n: u64) -> Self {
+        // Warm the precomputed lookup tables for wide operands. Best-effort and
+        // skipped under `no_std`; the backend's one-time guard makes repeats cheap.
+        #[cfg(feature = "std")]
+        if n >= (1 << 23) {
+            pure_bigint_internal::hydrate(n);
+        }
         cfg_digit_expr!(
             return if n > big_digit::MAX as u64 {
                 BigUint::new(vec![n as BigDigit, (n >> big_digit::BITS) as BigDigit])

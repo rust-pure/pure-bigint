@@ -19,6 +19,9 @@ mod division;
 mod multiplication;
 mod subtraction;
 
+#[cfg(feature = "std")]
+mod _cache;
+
 mod arbitrary;
 mod bits;
 mod convert;
